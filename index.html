@@ -77,8 +77,10 @@
   .flag { display: inline-block; width: 21px; height: 14px; vertical-align: -1px; margin-left: 4px; clip-path: inset(0 round 2px); box-shadow: 0 0 0 .5px rgba(0,0,0,.08); }
 
   a.inl { text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1.5px; text-underline-offset: 5px; transition: text-decoration-color .15s; }
-  /* old-Mac style selection: hovered links sit on a grey highlight */
-  a.inl:hover, a.inl:focus-visible, a.ref:hover, a.ref:focus-visible { background: var(--line); color: var(--ink); text-decoration-color: transparent; box-shadow: 0 0 0 2px var(--line); outline: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  /* old-Mac style selection: hovered links sit on a grey highlight; mouse devices only, so it can't stick after a tap on phones */
+  @media (hover: hover) {
+    a.inl:hover, a.inl:focus-visible, a.ref:hover, a.ref:focus-visible { background: var(--line); color: var(--ink); text-decoration-color: transparent; box-shadow: 0 0 0 2px var(--line); outline: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  }
   .refs { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
   .ref { color: var(--ink); }
   a.ref { text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1.5px; text-underline-offset: 5px; transition: color .15s, text-decoration-color .15s; }
@@ -91,8 +93,10 @@
   .proj { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
   .yr { color: var(--muted); font-family: var(--mono); font-size: 13px; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .title { color: var(--ink); font-size: 16.5px; line-height: 22px; text-wrap: balance; }
-  a.proj:hover, a.proj:focus-visible { background: var(--line); box-shadow: 0 0 0 4px var(--line); outline: none; }
-  a.proj:hover .yr, a.proj:focus-visible .yr { color: var(--ink); }
+  @media (hover: hover) {
+    a.proj:hover, a.proj:focus-visible { background: var(--line); box-shadow: 0 0 0 4px var(--line); outline: none; }
+    a.proj:hover .yr, a.proj:focus-visible .yr { color: var(--ink); }
+  }
   .meta { color: var(--muted); margin-top: 8px; display: flex; align-items: center; gap: 9px; }
   .meta i { font-style: normal; }
 

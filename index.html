@@ -134,13 +134,14 @@
   #boot .crt { position: absolute; inset: 0; background: repeating-conic-gradient(#000 0 25%, #FFF 0 50%) 0 0 / 2px 2px; animation: b-crt .5s .2s ease-out both; }
   #boot .pan { position: relative; flex: none; width: 556px; padding: 34px 46px 30px; background: #DDD; border: 1px solid #444; box-shadow: inset 1px 1px #FFF, inset -1px -1px #9A9A9A; text-align: center; animation: b-pop .01s .9s both; }
   #boot .logo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; height: 290px; background: #FFF; border: 1px solid #333; }
-  #boot .tile { display: grid; place-items: center; width: 144px; height: 112px; background: #83FAFE; }
-  #boot .tile svg { width: 84px; height: 84px; fill: #000; }
+  /* the س is a 1-bit bitmap like an old icon; the aqua stays solid neon */
+  #boot .tile { display: grid; place-items: center; width: 144px; height: 112px; background: #83FAFE; border: 1px solid #000; box-shadow: 2px 2px #000; }
+  #boot .tile svg { width: 90px; height: 66px; fill: #000; }
   #boot .wm { color: #000; font: 500 46px/1 var(--mono); letter-spacing: -.03em; }
   #boot .wm span { padding: 0 .06em; background: linear-gradient(transparent 22%, #83FAFE 22% 90%, transparent 90%); }
   #boot .t { margin: 22px 0 10px; color: #111; font: 600 14px/18px var(--mono); letter-spacing: .02em; }
-  #boot .pb { width: 210px; height: 14px; margin: 0 auto; border: 1px solid #333; background: #83FAFE; }
-  #boot .pf { width: 0; height: 100%; background: #4A4A4A; animation: b-fill 2.1s 1.2s linear forwards; }
+  #boot .pb { width: 210px; height: 14px; margin: 0 auto; border: 1px solid #000; background: #000; }
+  #boot .pf { width: 0; height: 100%; background: #83FAFE; animation: b-fill 2.1s 1.2s linear forwards; }
   #boot .ext { position: absolute; left: 14px; bottom: 12px; display: flex; gap: 10px; }
   #boot .ext img { width: 32px; height: 32px; border-radius: 7px; animation: b-pop .01s both; }
   #boot .ext img:nth-child(1) { animation-delay: 1.5s; }
@@ -159,7 +160,7 @@
   <div class="crt"></div>
   <div class="pan">
     <div class="logo">
-      <div class="tile"><svg viewBox="0 0 100 100"><path d="M98.00 21.89Q98.00 23.96 97.11 28.86Q95.92 34.79 94.59 36.72Q92.07 40.28 86.72 40.28Q79.90 40.28 77.68 37.17Q75.15 41.17 71.37 42.73Q67.59 44.29 59.28 44.73Q59.13 45.48 59.28 47.26Q59.58 49.78 59.58 51.26Q59.58 60.16 54.38 72.92Q45.78 80.93 42.66 83.01Q34.06 88.50 23.82 88.50Q14.48 88.50 8.10 80.93Q1.72 73.37 2.01 62.68Q2.16 55.27 5.28 47.55Q8.10 40.58 9.88 40.58L9.88 40.58Q11.66 40.58 10.17 44.29Q8.10 49.48 8.10 57.49Q8.10 74.85 26.05 74.85Q35.99 74.85 44.59 69.58Q53.20 64.32 54.68 57.05Q54.09 46.37 51.12 40.58Q47.86 34.20 47.86 34.05Q47.86 28.71 50.23 23.07Q50.82 21.59 52.60 23.07Q54.38 25.00 57.35 32.42L62.84 32.42Q72.48 32.42 75.75 26.34Q78.12 20.70 80.49 14.91Q82.27 14.62 82.72 15.73Q83.16 16.84 83.46 17.88Q83.31 18.33 81.53 24.85Q84.94 27.52 90.14 27.52Q91.18 27.52 91.40 27.00Q91.62 26.49 91.77 26.04Q91.47 25.30 90.43 23.37Q89.54 21.89 89.54 20.55Q89.54 21.74 92.96 11.50Q98.00 14.32 98.00 21.89Z"/></svg></div>
+      <div class="tile"><svg viewBox="0 0 30 22" shape-rendering="crispEdges"><path d="M23 0h2v1h-2zM27 0h2v1h-2zM23 1h2v1h-2zM27 1h3v1h-3zM23 2h2v1h-2zM27 2h3v1h-3zM15 3h1v1h-1zM23 3h2v1h-2zM27 3h3v1h-3zM14 4h3v1h-3zM22 4h7v1h-7zM14 5h15v1h-15zM14 6h15v1h-15zM15 7h8v1h-8zM24 7h4v1h-4zM2 8h1v1h-1zM15 8h7v1h-7zM2 9h1v1h-1zM16 9h2v1h-2zM1 10h2v1h-2zM16 10h2v1h-2zM1 11h2v1h-2zM16 11h2v1h-2zM1 12h2v1h-2zM16 12h2v1h-2zM0 13h2v1h-2zM16 13h2v1h-2zM0 14h3v1h-3zM16 14h2v1h-2zM0 15h3v1h-3zM15 15h2v1h-2zM1 16h2v1h-2zM14 16h3v1h-3zM1 17h4v1h-4zM12 17h5v1h-5zM1 18h15v1h-15zM2 19h13v1h-13zM3 20h10v1h-10zM5 21h6v1h-6z"/></svg></div>
       <div class="wm">sana<span>.computer</span></div>
     </div>
     <p class="t">Entering Sana’s computer...</p>

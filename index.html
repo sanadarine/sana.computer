@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try { if (!sessionStorage.boot && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.className = "boot"; } catch (e) {}</script>
+<script>(function () { var ar = location.hash == "#ar"; try { ar = ar || localStorage.lang == "ar"; } catch (e) {} if (ar) { document.documentElement.lang = "ar"; document.documentElement.dir = "rtl"; } })();</script>
+<noscript><style>.lang { display: none; }</style></noscript>
 <title>Sana Darine Hamdan</title>
 <meta name="description" content="Founder of Blossom Berry Labs and co-founder of Scyfi Super Intelligence. Based between Dubai and Detroit.">
 <link rel="canonical" href="https://sana.computer/">
@@ -36,22 +38,20 @@
   a { color: inherit; text-decoration: none; }
   /* old-computer pixel cursors: arrow everywhere, pointing hand on links */
   html { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='17' viewBox='0 0 12 17' shape-rendering='crispEdges'%3E%3Cpath fill='%23fff' d='M1 2h1v1h-1zM1 3h2v1h-2zM1 4h3v1h-3zM1 5h4v1h-4zM1 6h5v1h-5zM1 7h6v1h-6zM1 8h7v1h-7zM1 9h8v1h-8zM1 10h5v1h-5zM1 11h2v1h-2zM4 11h2v1h-2zM1 12h1v1h-1zM5 12h2v1h-2zM5 13h2v1h-2zM6 14h2v1h-2zM6 15h2v1h-2z'/%3E%3Cpath d='M0 0h1v1h-1zM0 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1zM0 7h1v1h-1zM7 7h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM0 9h1v1h-1zM9 9h1v1h-1zM0 10h1v1h-1zM6 10h5v1h-5zM0 11h1v1h-1zM3 11h1v1h-1zM6 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM7 12h1v1h-1zM0 13h2v1h-2zM4 13h1v1h-1zM7 13h1v1h-1zM0 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM6 16h2v1h-2z'/%3E%3C/svg%3E") 0 0, auto; }
-  a { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='17' viewBox='0 0 16 17' shape-rendering='crispEdges'%3E%3Cpath fill='%23fff' d='M5 1h2v1h-2zM5 2h2v1h-2zM5 3h2v1h-2zM5 4h2v1h-2zM5 5h2v1h-2zM8 5h2v1h-2zM5 6h2v1h-2zM8 6h2v1h-2zM11 6h2v1h-2zM5 7h2v1h-2zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h1v1h-1zM1 8h2v1h-2zM5 8h10v1h-10zM1 9h3v1h-3zM5 9h10v1h-10zM2 10h13v1h-13zM3 11h12v1h-12zM3 12h11v1h-11zM4 13h10v1h-10zM4 14h9v1h-9zM5 15h8v1h-8z'/%3E%3Cpath d='M5 0h2v1h-2zM4 1h1v1h-1zM7 1h1v1h-1zM4 2h1v1h-1zM7 2h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM4 4h1v1h-1zM7 4h3v1h-3zM4 5h1v1h-1zM7 5h1v1h-1zM10 5h3v1h-3zM4 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM13 6h2v1h-2zM1 7h2v1h-2zM4 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h2v1h-2zM15 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1zM15 9h1v1h-1zM1 10h1v1h-1zM15 10h1v1h-1zM2 11h1v1h-1zM15 11h1v1h-1zM2 12h1v1h-1zM14 12h1v1h-1zM3 13h1v1h-1zM14 13h1v1h-1zM3 14h1v1h-1zM13 14h1v1h-1zM4 15h1v1h-1zM13 15h1v1h-1zM4 16h10v1h-10z'/%3E%3C/svg%3E") 5 0, pointer; }
+  a, button { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='17' viewBox='0 0 16 17' shape-rendering='crispEdges'%3E%3Cpath fill='%23fff' d='M5 1h2v1h-2zM5 2h2v1h-2zM5 3h2v1h-2zM5 4h2v1h-2zM5 5h2v1h-2zM8 5h2v1h-2zM5 6h2v1h-2zM8 6h2v1h-2zM11 6h2v1h-2zM5 7h2v1h-2zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h1v1h-1zM1 8h2v1h-2zM5 8h10v1h-10zM1 9h3v1h-3zM5 9h10v1h-10zM2 10h13v1h-13zM3 11h12v1h-12zM3 12h11v1h-11zM4 13h10v1h-10zM4 14h9v1h-9zM5 15h8v1h-8z'/%3E%3Cpath d='M5 0h2v1h-2zM4 1h1v1h-1zM7 1h1v1h-1zM4 2h1v1h-1zM7 2h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM4 4h1v1h-1zM7 4h3v1h-3zM4 5h1v1h-1zM7 5h1v1h-1zM10 5h3v1h-3zM4 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM13 6h2v1h-2zM1 7h2v1h-2zM4 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM3 8h2v1h-2zM15 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1zM15 9h1v1h-1zM1 10h1v1h-1zM15 10h1v1h-1zM2 11h1v1h-1zM15 11h1v1h-1zM2 12h1v1h-1zM14 12h1v1h-1zM3 13h1v1h-1zM14 13h1v1h-1zM3 14h1v1h-1zM13 14h1v1h-1zM4 15h1v1h-1zM13 15h1v1h-1zM4 16h10v1h-10z'/%3E%3C/svg%3E") 5 0, pointer; }
   svg { display: block; }
   .mono { font-family: var(--mono); font-size: 14px; line-height: 20px; letter-spacing: .02em; text-transform: uppercase; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .wrap { max-width: 1458px; margin: 0 auto; padding: 0 85px; }
 
-  /* top bar: icons left; pill + email aligned to the right column */
+  /* top bar: the ع language switch on the right; LinkedIn and email sit in the footer */
   .bar { display: flex; justify-content: space-between; align-items: center; height: 100px; border-bottom: 1px solid var(--ink); }
-  .icons { display: flex; gap: 15px; color: var(--muted); }
-  .icons a, .right a { transition: color .15s; }
+  .icons { display: flex; align-items: center; gap: 15px; color: var(--muted); }
+  .mail { display: flex; align-items: center; gap: 10px; }
+  .icons a, .lang { transition: color .15s; }
   .icons a:hover { color: var(--ink); }
   .icons svg { width: 20px; height: 20px; }
-  .right a:hover { color: var(--ink); }
-  .right { margin-left: auto; display: flex; justify-content: flex-end; align-items: center; gap: 40px; color: var(--muted); white-space: nowrap; }
-  .mail { display: inline-flex; align-items: center; gap: 10px; text-transform: none; }
-  .mail svg { width: 20px; height: 20px; }
+  .right { margin-inline-start: auto; display: flex; justify-content: flex-end; align-items: center; gap: 40px; color: var(--muted); white-space: nowrap; }
 
   /* two columns */
   .grid { display: grid; grid-template-columns: minmax(0, 740px) 440px; column-gap: 64px; grid-template-rows: auto 1fr; justify-content: space-between; padding: 36px 0 150px; }
@@ -68,13 +68,13 @@
   p { margin: 0; }
   b { color: var(--ink); font-weight: 400; }
   .label { color: var(--muted); margin: 40px 0 18px; text-transform: none; }
-  .label::before { content: ""; display: inline-block; width: 14px; height: 11px; margin-right: 8px; vertical-align: -1px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'%3E%3Cpath d='M.5 10.5v-10h5l1.5 2h6.5v8z' fill='none' stroke='%23000'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'%3E%3Cpath d='M.5 10.5v-10h5l1.5 2h6.5v8z' fill='none' stroke='%23000'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .label::before { content: ""; display: inline-block; width: 14px; height: 11px; margin-inline-end: 8px; vertical-align: -1px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'%3E%3Cpath d='M.5 10.5v-10h5l1.5 2h6.5v8z' fill='none' stroke='%23000'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'%3E%3Cpath d='M.5 10.5v-10h5l1.5 2h6.5v8z' fill='none' stroke='%23000'/%3E%3C/svg%3E") center / contain no-repeat; }
   .chip { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; vertical-align: middle; position: relative; top: -2px; overflow: hidden; margin: 0 1px; background: #ECECE7; color: #2E2E2E; }
   .nw { white-space: nowrap; }
   .nw a.inl { white-space: normal; }
   .chip img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
   .chip .logo { width: 17px; height: 17px; }
-  .flag { display: inline-block; width: 21px; height: 14px; vertical-align: -1px; margin-left: 4px; clip-path: inset(0 round 2px); box-shadow: 0 0 0 .5px rgba(0,0,0,.08); }
+  .flag { display: inline-block; width: 21px; height: 14px; vertical-align: -1px; margin-inline-start: 4px; clip-path: inset(0 round 2px); box-shadow: 0 0 0 .5px rgba(0,0,0,.08); }
 
   a.inl { text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1.5px; text-underline-offset: 5px; transition: text-decoration-color .15s; }
   /* old-Mac style selection: hovered links sit on a grey highlight; mouse devices only, so it can't stick after a tap on phones */
@@ -91,7 +91,7 @@
   .projects .list + .label { margin-top: 36px; }
   .list { display: grid; gap: 12px; }
   .proj { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-  .yr { color: var(--muted); font-family: var(--mono); font-size: 13px; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .yr { direction: ltr; color: var(--muted); font-family: var(--mono); font-size: 13px; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .title { color: var(--ink); font-size: 16.5px; line-height: 22px; text-wrap: balance; }
   @media (hover: hover) {
     a.proj:hover, a.proj:focus-visible { background: var(--line); box-shadow: 0 0 0 4px var(--line); outline: none; }
@@ -100,7 +100,16 @@
   .meta { color: var(--muted); margin-top: 8px; display: flex; align-items: center; gap: 9px; }
   .meta i { font-style: normal; }
 
-  footer { display: flex; align-items: center; height: 168px; padding-bottom: 12px; border-top: 1px solid var(--ink); color: var(--muted); font: 14px/20px var(--mono); }
+  /* Arabic: the ع button in the top bar sets html lang=ar dir=rtl (scripts in head and at the end of body); .en and .ar parts show only in their language */
+  html:not([lang=ar]) .ar, html[lang=ar] .en { display: none; }
+  .ar { letter-spacing: 0; } /* letter spacing breaks up joined Arabic letters */
+  .mono .ar { font-family: var(--sans); font-size: 1.1em; } /* the code font has no Arabic letters */
+  .ar .nw a.inl { white-space: nowrap; } /* English names stay on one line inside Arabic text */
+  /* quiet text switch, like Apple's language links: the language's own name in small grey system text */
+  .lang { padding: 0; border: 0; background: none; color: inherit; font: 14px/20px var(--sans); }
+  .lang:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+  footer { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 16px; height: 168px; padding-bottom: 12px; border-top: 1px solid var(--ink); color: var(--muted); font: 14px/20px var(--mono); }
 
   /* in between: same two columns, scaled down */
   @media (max-width: 1240px) {
@@ -116,7 +125,6 @@
     .mono { font-size: 12px; line-height: 16px; }
     .bar { display: flex; justify-content: space-between; height: 76px; padding-top: 0; }
     .right { gap: 14px; }
-    .mail svg { width: 18px; height: 18px; }
     .grid { display: block; padding: 30px 0 64px; }
     .projects { padding-top: 0; margin-top: 40px; }
     .me { margin-bottom: 26px; }
@@ -125,7 +133,7 @@
   }
 
   /* Late-90s Mac style start-up screen, first visit only (see the scripts in head and at the end of body). Every rule is scoped to #boot. */
-  #boot { display: none; }
+  #boot { display: none; direction: ltr; }
   .boot body { overflow: hidden; }
   .boot #boot { display: flex; align-items: center; justify-content: center; position: fixed; inset: 0; z-index: 10; background: #000; transition: opacity .15s; }
   #boot.off { opacity: 0; }
@@ -170,11 +178,8 @@
 </div>
 <div class="wrap">
   <header class="bar">
-    <nav class="icons" aria-label="Links">
-      <a href="https://www.linkedin.com/in/sanadarinehamdan" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
-    </nav>
     <div class="right">
-      <a class="mail mono" href="mailto:sana.hdarine@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3.5 6 8.5 7 8.5-7M3.5 18.5l6.5-6M20.5 18.5l-6.5-6"/></svg><span>sana.hdarine@gmail.com</span></a>
+      <button class="lang" type="button"><span class="en" lang="ar">العربية</span><span class="ar" lang="en">English</span></button>
     </div>
   </header>
 
@@ -184,14 +189,15 @@
         <div class="avatar"><img src="img/sana.jpg" alt="Sana Darine Hamdan"></div>
         <div>
           <div class="name">Sana Darine Hamdan</div>
-          <div class="role mono">Builder &amp; researcher</div>
+          <div class="role mono"><span class="en">Builder &amp; researcher</span><span class="ar" lang="ar">بناء وبحث</span></div>
         </div>
       </div>
-      <p>Hello! I'm Sana. I founded <b>Blossom Berry </b><span class="nw"><b>Labs</b>&nbsp;<span class="chip"><img src="img/bbl.png" alt="Blossom Berry Labs logo"></span></span>, where we design nutrition around your values instead of your calorie count, and our first app, <span class="nw"><a class="inl" href="https://daniya.app" target="_blank" rel="noopener"><b>Daniya</b></a>&nbsp;<span class="chip"><img src="img/daniya.png" alt="Daniya logo"></span></span>, lands on the App Store in December 2026. I'm also co-founder of <span class="nw"><a class="inl" href="https://scyfi.si" target="_blank" rel="noopener"><b>Scyfi Super Intelligence</b></a>&nbsp;<span class="chip"><img src="img/scyfi.png" alt="Scyfi logo"></span></span>, where a team of AI agents helps new founders and experienced investors build their strategy, starting with a tool for making the most of events and exhibitions. I'm based between <b>Dubai, UAE</b><svg class="flag" viewBox="0 0 12 6" preserveAspectRatio="none" role="img" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#fff"/><rect y="4" width="12" height="2" fill="#000"/><rect width="3" height="6" fill="#FF0000"/></svg> and <b>Detroit, MI</b><svg class="flag" viewBox="0 0 19 13" preserveAspectRatio="none" role="img" aria-label="US flag"><rect width="19" height="13" fill="#fff"/><path d="M0 0h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0z" fill="#B22234"/><rect width="7.6" height="7" fill="#3C3B6E"/></svg>.</p>
+      <p class="en">Hello! I'm Sana. I founded <b>Blossom Berry </b><span class="nw"><b>Labs</b>&nbsp;<span class="chip"><img src="img/bbl.png" alt="Blossom Berry Labs logo"></span></span>, where we design nutrition around your values instead of your calorie count, and our first app, <span class="nw"><a class="inl" href="https://daniya.app" target="_blank" rel="noopener"><b>Daniya</b></a>&nbsp;<span class="chip"><img src="img/daniya.png" alt="Daniya logo"></span></span>, lands on the App Store in December 2026. I'm also co-founder of <span class="nw"><a class="inl" href="https://scyfi.si" target="_blank" rel="noopener"><b>Scyfi Super Intelligence</b></a>&nbsp;<span class="chip"><img src="img/scyfi.png" alt="Scyfi logo"></span></span>, where a team of AI agents helps new founders and experienced investors build their strategy, starting with a tool for making the most of events and exhibitions. I'm based between <b>Dubai, UAE</b><svg class="flag" viewBox="0 0 12 6" preserveAspectRatio="none" role="img" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#fff"/><rect y="4" width="12" height="2" fill="#000"/><rect width="3" height="6" fill="#FF0000"/></svg> and <b>Detroit, MI</b><svg class="flag" viewBox="0 0 19 13" preserveAspectRatio="none" role="img" aria-label="US flag"><rect width="19" height="13" fill="#fff"/><path d="M0 0h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0z" fill="#B22234"/><rect width="7.6" height="7" fill="#3C3B6E"/></svg>.</p>
+      <p class="ar" lang="ar">مرحبًا! أنا سنا. أسّستُ <span class="nw"><b>Blossom Berry Labs</b>&nbsp;<span class="chip"><img src="img/bbl.png" alt="Blossom Berry Labs logo"></span></span>، حيث نصمّم التغذية بما يناسب قيمك لا عدد سعراتك الحرارية، وتطبيقنا الأول <span class="nw"><a class="inl" href="https://daniya.app" target="_blank" rel="noopener"><b>Daniya</b></a>&nbsp;<span class="chip"><img src="img/daniya.png" alt="Daniya logo"></span></span> ينطلق على <span class="nw">App Store</span> في ديسمبر 2026. كما شاركتُ في تأسيس <span class="nw"><a class="inl" href="https://scyfi.si" target="_blank" rel="noopener"><b>Scyfi Super Intelligence</b></a>&nbsp;<span class="chip"><img src="img/scyfi.png" alt="Scyfi logo"></span></span>، حيث يساعد فريقٌ من وكلاء الذكاء الاصطناعي المؤسسين الجدد والمستثمرين المتمرّسين على بناء استراتيجياتهم، بدءًا بأداة تساعدهم على تحقيق أقصى استفادة من الفعاليات والمعارض. أتنقّل بين <b>دبي، الإمارات</b><svg class="flag" viewBox="0 0 12 6" preserveAspectRatio="none" role="img" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#fff"/><rect y="4" width="12" height="2" fill="#000"/><rect width="3" height="6" fill="#FF0000"/></svg> و<b>ديترويت، ميشيغان</b><svg class="flag" viewBox="0 0 19 13" preserveAspectRatio="none" role="img" aria-label="US flag"><rect width="19" height="13" fill="#fff"/><path d="M0 0h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0zm0 2h19v1H0z" fill="#B22234"/><rect width="7.6" height="7" fill="#3C3B6E"/></svg>.</p>
     </section>
 
     <aside class="projects" id="work">
-      <div class="label mono"><span aria-hidden="true">field_notes/</span><span class="sr">Field notes</span></div>
+      <div class="label mono"><span class="en" aria-hidden="true">field_notes/</span><span class="en sr">Field notes</span><span class="ar" lang="ar" aria-hidden="true">ملاحظات_ميدانية/</span><span class="ar sr" lang="ar">ملاحظات ميدانية</span></div>
       <div class="list">
         <a class="proj" href="https://sanahamdan.notion.site/M-nchner-Zeitschrift-9c5baca64d0f4140825c684a902d8f16" target="_blank" rel="noopener">
           <span class="title">Münchner Zeitschrift, Lessons from Munich</span><span class="yr">2024</span>
@@ -203,7 +209,7 @@
           <span class="title">Dubai Future Forum</span><span class="yr">2025</span>
         </a>
       </div>
-      <div class="label mono"><span aria-hidden="true">babson_coursework/</span><span class="sr">Babson coursework</span></div>
+      <div class="label mono"><span class="en" aria-hidden="true">babson_coursework/</span><span class="en sr">Babson coursework</span><span class="ar" lang="ar" aria-hidden="true">مقررات_بابسون/</span><span class="ar sr" lang="ar">مقررات بابسون</span></div>
       <div class="list">
         <a class="proj" href="https://sanahamdan.notion.site/Consulting-Project-AdvanceBox-41e2c00368a6810cac97fb2333438958" target="_blank" rel="noopener">
           <span class="title">Consulting Project: AdvanceBox</span><span class="yr">2024</span>
@@ -215,7 +221,7 @@
           <span class="title">LINK: Sustainable Fashion Investment Brief</span><span class="yr">2023</span>
         </a>
       </div>
-      <div class="label mono"><span aria-hidden="true">msu_coursework/</span><span class="sr">MSU coursework</span></div>
+      <div class="label mono"><span class="en" aria-hidden="true">msu_coursework/</span><span class="en sr">MSU coursework</span><span class="ar" lang="ar" aria-hidden="true">مقررات_ولاية_ميشيغان/</span><span class="ar sr" lang="ar">مقررات جامعة ولاية ميشيغان</span></div>
       <div class="list">
         <a class="proj" href="https://sanahamdan.notion.site/ESHP170-5e24fb1b37b041788dac064a399c817f" target="_blank" rel="noopener">
           <span class="title">ESHP 170: Business Model Development</span><span class="yr">2023</span>
@@ -230,7 +236,7 @@
           <span class="title">No-Code Apps with Glide</span><span class="yr">2023</span>
         </a>
       </div>
-      <div class="label mono"><span aria-hidden="true">educational_tools/</span><span class="sr">Educational tools</span></div>
+      <div class="label mono"><span class="en" aria-hidden="true">educational_tools/</span><span class="en sr">Educational tools</span><span class="ar" lang="ar" aria-hidden="true">أدوات_تعليمية/</span><span class="ar sr" lang="ar">أدوات تعليمية</span></div>
       <div class="list">
         <a class="proj" href="https://inv200designthinkingworld.web.app/" target="_blank" rel="noopener">
           <span class="title">Design Thinking World</span>
@@ -242,16 +248,19 @@
     </aside>
 
     <section class="rest">
-      <div class="label mono"><span aria-hidden="true">study/</span><span class="sr">Study</span></div>
-      <p>I hold a BS in Nutritional Science from <b>Michigan State </b><span class="nw"><b>University</b>&nbsp;<span class="chip" style="color:#18453B"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University"><path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1M21.5 9.2v5"/></svg></span></span> (MI, USA), and an MS in Management in Entrepreneurial Leadership from <b>Babson </b><span class="nw"><b>College</b>&nbsp;<span class="chip" style="color:#18453B"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University"><path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1M21.5 9.2v5"/></svg></span></span> (MA, USA).</p>
+      <div class="label mono"><span class="en" aria-hidden="true">study/</span><span class="en sr">Study</span><span class="ar" lang="ar" aria-hidden="true">الدراسة/</span><span class="ar sr" lang="ar">الدراسة</span></div>
+      <p class="en">I hold a BS in Nutritional Science from <b>Michigan State </b><span class="nw"><b>University</b>&nbsp;<span class="chip" style="color:#18453B"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University"><path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1M21.5 9.2v5"/></svg></span></span> (MI, USA), and an MS in Management in Entrepreneurial Leadership from <b>Babson </b><span class="nw"><b>College</b>&nbsp;<span class="chip" style="color:#18453B"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University"><path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1M21.5 9.2v5"/></svg></span></span> (MA, USA).</p>
+      <p class="ar" lang="ar">حصلتُ على بكالوريوس في علوم التغذية من <b>جامعة ولاية </b><span class="nw"><b>ميشيغان</b>&nbsp;<span class="chip" style="color:#18453B"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University"><path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1M21.5 9.2v5"/></svg></span></span> في الولايات المتحدة، وعلى ماجستير في الإدارة تخصّص القيادة الريادية من <b>كلية </b><span class="nw"><b>بابسون</b>&nbsp;<span class="chip" style="color:#18453B"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University"><path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.1c0 1.5 2.5 2.8 5.5 2.8s5.5-1.3 5.5-2.8v-4.1M21.5 9.2v5"/></svg></span></span> في ولاية ماساتشوستس.</p>
 
-      <div class="label mono"><span aria-hidden="true">experience/</span><span class="sr">Experience</span></div>
-      <p>As a former instructor at the <b>American University in the </b><span class="nw"><b>Emirates</b>&nbsp;<span class="chip" style="color:#E8741C"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University building"><path d="M3.5 9.5 12 4.8l8.5 4.7z"/><path d="M6 11v6.5M10 11v6.5M14 11v6.5M18 11v6.5M4 19.5h16"/></svg></span></span>, I taught more than 1,000 undergraduates, most of them Emirati, hands-on design thinking and practical business-building skills. Many have gone on to build impact in their local communities and support local Emirati businesses. I also spoke on the Future of EduTech panel at the <b>Future Innovation </b><span class="nw"><b>Summit</b>&nbsp;<span class="chip" style="color:#5B4BDB"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Microphone"><rect x="9" y="3.5" width="6" height="10.5" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5v3M9 20.5h6"/></svg></span></span> in Dubai in 2025.</p>
+      <div class="label mono"><span class="en" aria-hidden="true">experience/</span><span class="en sr">Experience</span><span class="ar" lang="ar" aria-hidden="true">الخبرة/</span><span class="ar sr" lang="ar">الخبرة</span></div>
+      <p class="en">As a former instructor at the <b>American University in the </b><span class="nw"><b>Emirates</b>&nbsp;<span class="chip" style="color:#E8741C"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University building"><path d="M3.5 9.5 12 4.8l8.5 4.7z"/><path d="M6 11v6.5M10 11v6.5M14 11v6.5M18 11v6.5M4 19.5h16"/></svg></span></span>, I taught more than 1,000 undergraduates, most of them Emirati, hands-on design thinking and practical business-building skills. Many have gone on to build impact in their local communities and support local Emirati businesses. I also spoke on the Future of EduTech panel at the <b>Future Innovation </b><span class="nw"><b>Summit</b>&nbsp;<span class="chip" style="color:#5B4BDB"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Microphone"><rect x="9" y="3.5" width="6" height="10.5" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5v3M9 20.5h6"/></svg></span></span> in Dubai in 2025.</p>
+      <p class="ar" lang="ar">خلال عملي السابق في <b>الجامعة الأمريكية في </b><span class="nw"><b>الإمارات</b>&nbsp;<span class="chip" style="color:#E8741C"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="University building"><path d="M3.5 9.5 12 4.8l8.5 4.7z"/><path d="M6 11v6.5M10 11v6.5M14 11v6.5M18 11v6.5M4 19.5h16"/></svg></span></span>، درّستُ التفكير التصميمي بأسلوب تطبيقي ومهارات عملية لبناء المشاريع لأكثر من 1,000 طالب وطالبة في مرحلة البكالوريوس، معظمهم من الإماراتيين. وقد واصل كثيرون منهم صنع أثرٍ في مجتمعاتهم المحلية ودعم المشاريع الإماراتية المحلية. كما تحدّثتُ في جلسة <span class="nw">Future of EduTech</span> ضمن <span class="nw"><b>Future Innovation Summit</b>&nbsp;<span class="chip" style="color:#5B4BDB"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Microphone"><rect x="9" y="3.5" width="6" height="10.5" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5v3M9 20.5h6"/></svg></span></span> في دبي عام 2025.</p>
 
-      <div class="label mono"><span aria-hidden="true">approach/</span><span class="sr">Approach</span></div>
-      <p>My daily work spans value proposition design, user interviews, prototyping and synthesis, and I use <b>Claude </b><span class="nw"><b>Code</b>&nbsp;<span class="chip" style="color:#D97757"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" role="img" aria-label="Claude logo"><path d="M12.00 9.80L12.00 2.80M13.19 10.15L16.11 5.61M14.00 11.09L20.37 8.18M14.18 12.31L19.52 13.08M13.66 13.44L18.95 18.02M12.62 14.11L14.14 19.29M11.38 14.11L9.41 20.83M10.34 13.44L6.26 16.98M9.82 12.31L2.89 13.31M10.00 11.09L5.09 8.84M10.81 10.15L7.03 4.26"/></svg></span></span>, <span class="nw"><b>Figma</b>&nbsp;<span class="chip"><svg class="logo" viewBox="0 0 24 24" role="img" aria-label="Figma logo"><path d="M12 2.5H9a3 3 0 0 0 0 6h3z" fill="#F24E1E"/><path d="M12 2.5h3a3 3 0 0 1 0 6h-3z" fill="#FF7262"/><path d="M12 8.5H9a3 3 0 0 0 0 6h3z" fill="#A259FF"/><circle cx="15" cy="11.5" r="3" fill="#1ABCFE"/><path d="M12 14.5H9a3 3 0 1 0 3 3z" fill="#0ACF83"/></svg></span></span> and <span class="nw"><b>Miro</b>&nbsp;<span class="chip"><svg class="logo" viewBox="0 0 24 24" role="img" aria-label="Miro logo"><rect x="2" y="2" width="20" height="20" rx="5" fill="#FFD02F"/><path d="M7.5 17.5 10 6.5M11 17.5 13.5 6.5M14.5 17.5 17 6.5" stroke="#050038" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span></span> to bring ideas to life. I'm invested in collaborating with and building alongside others locally, creating solutions born in this region. My favorite tool, though, is still pen and <span class="nw">paper&nbsp;<span class="chip" style="color:#D99A00"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Paper and pencil"><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7a1.5 1.5 0 0 1 1.5-1.5H11"/><path d="m17.6 3.9 2.5 2.5-8.2 8.2-3.3.8.8-3.3z"/></svg></span></span>.</p>
+      <div class="label mono"><span class="en" aria-hidden="true">approach/</span><span class="en sr">Approach</span><span class="ar" lang="ar" aria-hidden="true">أسلوب_العمل/</span><span class="ar sr" lang="ar">أسلوب العمل</span></div>
+      <p class="en">My daily work spans value proposition design, user interviews, prototyping and synthesis, and I use <b>Claude </b><span class="nw"><b>Code</b>&nbsp;<span class="chip" style="color:#D97757"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" role="img" aria-label="Claude logo"><path d="M12.00 9.80L12.00 2.80M13.19 10.15L16.11 5.61M14.00 11.09L20.37 8.18M14.18 12.31L19.52 13.08M13.66 13.44L18.95 18.02M12.62 14.11L14.14 19.29M11.38 14.11L9.41 20.83M10.34 13.44L6.26 16.98M9.82 12.31L2.89 13.31M10.00 11.09L5.09 8.84M10.81 10.15L7.03 4.26"/></svg></span></span>, <span class="nw"><b>Figma</b>&nbsp;<span class="chip"><svg class="logo" viewBox="0 0 24 24" role="img" aria-label="Figma logo"><path d="M12 2.5H9a3 3 0 0 0 0 6h3z" fill="#F24E1E"/><path d="M12 2.5h3a3 3 0 0 1 0 6h-3z" fill="#FF7262"/><path d="M12 8.5H9a3 3 0 0 0 0 6h3z" fill="#A259FF"/><circle cx="15" cy="11.5" r="3" fill="#1ABCFE"/><path d="M12 14.5H9a3 3 0 1 0 3 3z" fill="#0ACF83"/></svg></span></span> and <span class="nw"><b>Miro</b>&nbsp;<span class="chip"><svg class="logo" viewBox="0 0 24 24" role="img" aria-label="Miro logo"><rect x="2" y="2" width="20" height="20" rx="5" fill="#FFD02F"/><path d="M7.5 17.5 10 6.5M11 17.5 13.5 6.5M14.5 17.5 17 6.5" stroke="#050038" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span></span> to bring ideas to life. My favorite tool, though, is still pen and <span class="nw">paper&nbsp;<span class="chip" style="color:#D99A00"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Paper and pencil"><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7a1.5 1.5 0 0 1 1.5-1.5H11"/><path d="m17.6 3.9 2.5 2.5-8.2 8.2-3.3.8.8-3.3z"/></svg></span></span>. I'm invested in collaborating with and building alongside others locally.</p>
+      <p class="ar" lang="ar">يشمل عملي اليومي تصميم عروض القيمة، ومقابلات المستخدمين، وبناء النماذج الأولية، وتحليل النتائج، وأستخدم <span class="nw"><b>Claude Code</b>&nbsp;<span class="chip" style="color:#D97757"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" role="img" aria-label="Claude logo"><path d="M12.00 9.80L12.00 2.80M13.19 10.15L16.11 5.61M14.00 11.09L20.37 8.18M14.18 12.31L19.52 13.08M13.66 13.44L18.95 18.02M12.62 14.11L14.14 19.29M11.38 14.11L9.41 20.83M10.34 13.44L6.26 16.98M9.82 12.31L2.89 13.31M10.00 11.09L5.09 8.84M10.81 10.15L7.03 4.26"/></svg></span></span> و<span class="nw"><b>Figma</b>&nbsp;<span class="chip"><svg class="logo" viewBox="0 0 24 24" role="img" aria-label="Figma logo"><path d="M12 2.5H9a3 3 0 0 0 0 6h3z" fill="#F24E1E"/><path d="M12 2.5h3a3 3 0 0 1 0 6h-3z" fill="#FF7262"/><path d="M12 8.5H9a3 3 0 0 0 0 6h3z" fill="#A259FF"/><circle cx="15" cy="11.5" r="3" fill="#1ABCFE"/><path d="M12 14.5H9a3 3 0 1 0 3 3z" fill="#0ACF83"/></svg></span></span> و<span class="nw"><b>Miro</b>&nbsp;<span class="chip"><svg class="logo" viewBox="0 0 24 24" role="img" aria-label="Miro logo"><rect x="2" y="2" width="20" height="20" rx="5" fill="#FFD02F"/><path d="M7.5 17.5 10 6.5M11 17.5 13.5 6.5M14.5 17.5 17 6.5" stroke="#050038" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span></span> لتحويل الأفكار إلى واقع، لكن أداتي المفضّلة ما زالت الورقة <span class="nw">والقلم&nbsp;<span class="chip" style="color:#D99A00"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Paper and pencil"><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7a1.5 1.5 0 0 1 1.5-1.5H11"/><path d="m17.6 3.9 2.5 2.5-8.2 8.2-3.3.8.8-3.3z"/></svg></span></span>. يهمّني التعاون مع الآخرين والبناء معهم هنا محليًا.</p>
 
-      <div class="label mono"><span aria-hidden="true">research/</span><span class="sr">Research</span></div>
+      <div class="label mono"><span class="en" aria-hidden="true">research/</span><span class="en sr">Research</span><span class="ar" lang="ar" aria-hidden="true">الأبحاث/</span><span class="ar sr" lang="ar">الأبحاث</span></div>
       <ul class="refs">
         <li><a class="ref" href="docs/advancing-alzheimers-care.pdf" target="_blank" rel="noopener">Advancing Alzheimer's Care: Exploring the Integration of AI Technologies for Early Detection and Treatment — Challenges and Opportunities</a><div class="meta mono">2026<i>•</i>Springer</div></li>
         <li><a class="ref" href="https://aisel.aisnet.org/neais2025/13" target="_blank" rel="noopener">The AI Readiness Gap: How Student Perceptions Misalign with Professional Demands</a><div class="meta mono">2025<i>•</i>NEAIS</div></li>
@@ -260,7 +269,13 @@
     </section>
   </main>
 
-  <footer>© Sana Darine Hamdan 2026</footer>
+  <footer>
+    <span dir="ltr">© Sana Darine Hamdan 2026</span>
+    <nav class="icons" aria-label="Links">
+      <a href="https://www.linkedin.com/in/sanadarinehamdan" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      <a class="mail" href="mailto:sana.hdarine@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3.5 6 8.5 7 8.5-7M3.5 18.5l6.5-6M20.5 18.5l-6.5-6"/></svg><span>sana.hdarine@gmail.com</span></a>
+    </nav>
+  </footer>
 </div>
 <script>
 (function () {
@@ -278,6 +293,16 @@
   addEventListener("keydown", finish);
   addEventListener("pointerdown", finish);
 })();
+</script>
+<script>
+/* the ع / En button in the top bar switches the language and remembers it; #ar in the address shares the Arabic version */
+document.querySelector(".lang").addEventListener("click", function () {
+  var h = document.documentElement, ar = h.lang != "ar";
+  h.lang = ar ? "ar" : "en";
+  h.dir = ar ? "rtl" : "ltr";
+  try { localStorage.lang = h.lang; } catch (e) {}
+  history.replaceState(null, "", ar ? "#ar" : location.pathname + location.search);
+});
 </script>
 </body>
 </html>
